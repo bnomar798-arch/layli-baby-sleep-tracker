@@ -1,8 +1,9 @@
-# Layli — Free Baby Sleep Tracker
+# Layli - Free Baby Sleep Tracker
 
 ![Layli icon](layli-promo-icon.png)
 
 **Live app:** https://layli-babysleep.netlify.app
+**Android APK (v1.0.0, 1.4 MB):** [Download Layli-android-v1.0.0.apk](https://github.com/bnomar798-arch/layli-baby-sleep-tracker/releases/download/v1.0.0/Layli-android-v1.0.0.apk)
 **Open demo (no sign-up):** https://layli-babysleep.netlify.app/demo
 **Product Hunt launch (Dec 17):** https://www.producthunt.com/posts/layli
 
@@ -17,12 +18,16 @@ After weeks of 5am wake-ups and 20-minute naps, I built Layli so parents stop gu
 ![Night feeds, logged in one tap](layli-promo-night.png)
 
 ## Install (free, no app store)
-- Android (Chrome): menu → "Install app"
+- **Android APK (recommended):** [Layli-android-v1.0.0.apk](https://github.com/bnomar798-arch/layli-baby-sleep-tracker/releases/download/v1.0.0/Layli-android-v1.0.0.apk) — signed release build, Android 8.0+, 1.4 MB. Also available on the live site: https://layli-babysleep.netlify.app/layli-android-v1.0.0.apk
+  To install: download on your phone, open the file, allow installs from this source when Android asks (normal outside Google Play), then tap Install.
+- Android (Chrome, PWA): menu → "Install app"
 - iPhone (Safari): Share → "Add to Home Screen"
+
+SHA-256 of the APK: `D9C73E618A6A9472EF3F436E7C957F4C63A22554BF2541A6EF726197CB8E2B02`
 
 ![Features overview](layli-promo-en.png)
 
 ## Privacy
 Local-first by design: your data stays on your device unless you create an optional account to sync. No ads in the app, no selling data.
 
-Built by an exhausted dad. Feedback welcome — especially from parents of 0-12 month olds!
+Built by an exhausted dad. Feedback welcome - especially from parents of 0-12 month olds!
