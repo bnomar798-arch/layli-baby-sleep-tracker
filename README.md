@@ -1,4 +1,4 @@
-# Layli - Free Baby Sleep Tracker
+﻿# Layli - Free Baby Sleep Tracker
 
 ![Layli icon](layli-promo-icon.png)
 
@@ -23,7 +23,7 @@ After weeks of 5am wake-ups and 20-minute naps, I built Layli so parents stop gu
 - Android (Chrome, PWA): menu → "Install app"
 - iPhone (Safari): Share → "Add to Home Screen"
 
-SHA-256 of the APK: `D9C73E618A6A9472EF3F436E7C957F4C63A22554BF2541A6EF726197CB8E2B02`
+SHA-256 of the APK: `F2E92A4BF423398D5D407E00192C7F76F1ECF4C35E69D7C4058E77614CB4C772`
 
 ![Features overview](layli-promo-en.png)
 
